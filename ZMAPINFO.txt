@@ -1,0 +1,6 @@
+// SHINOBI WEAPON PACK - hooks the starting-loadout handler and the ninja status bar into the game
+GameInfo
+{
+	AddEventHandlers = "NinjaStartHandler"
+	StatusBarClass = "NinjaStatusBar"
+}
